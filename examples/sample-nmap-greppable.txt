@@ -1,0 +1,10 @@
+# Nmap 7.94SVN scan initiated Mon Feb 17 10:00:00 2026 as: nmap -sV -oG sample-nmap-greppable.txt 10.10.10.0/28
+Host: 10.10.10.1 ()	Status: Up
+Host: 10.10.10.1 ()	Ports: 22/open/tcp//ssh//OpenSSH 8.9p1/, 80/open/tcp//http//Apache httpd 2.4.52/, 443/open/tcp//ssl|http//Apache httpd 2.4.52/	Ignored State: closed (997)
+Host: 10.10.10.2 ()	Status: Up
+Host: 10.10.10.2 ()	Ports: 21/open/tcp//ftp//vsftpd 3.0.5/, 22/open/tcp//ssh//OpenSSH 8.9p1/, 3306/open/tcp//mysql//MySQL 8.0.32/	Ignored State: closed (997)
+Host: 10.10.10.5 ()	Status: Up
+Host: 10.10.10.5 ()	Ports: 80/open/tcp//http//nginx 1.24.0/, 8080/open/tcp//http-proxy//Squid http proxy 5.7/	Ignored State: filtered (998)
+Host: 10.10.10.10 ()	Status: Up
+Host: 10.10.10.10 ()	Ports: 135/open/tcp//msrpc//Microsoft Windows RPC/, 139/open/tcp//netbios-ssn//Microsoft Windows netbios-ssn/, 445/open/tcp//microsoft-ds//Windows Server 2019 Standard 17763 microsoft-ds/, 3389/open/tcp//ms-wbt-server//Microsoft Terminal Services/	Ignored State: filtered (996)
+# Nmap done at Mon Feb 17 10:01:23 2026 -- 16 IP addresses (4 hosts up) scanned in 83.21 seconds

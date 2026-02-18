@@ -1,0 +1,9 @@
+Found the following during recon:
+Target server is at 10.10.10.1 running Apache.
+Also check 10.10.10.2 (FTP + MySQL).
+DNS resolves app.target.htb to 10.10.10.5.
+Internal wiki mentions 192.168.1.100 and 192.168.1.200 for dev boxes.
+RDP available on 10.10.10.10:3389.
+Don't forget about the domain controller at dc01.corp.local (172.16.0.1).
+IPv6 address fe80::1 is also live (not handled by our tool yet).
+Random noise: phone 555-192-168 and zip 10100.
