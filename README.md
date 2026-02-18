@@ -33,7 +33,7 @@ examples/       → Sample inputs/outputs for testing and demos
 | Language | Starter Tool | What It Teaches |
 |----------|-------------|-----------------|
 | Bash | [`extract-ips.sh`](bash/extract-ips/) | regex, `getopts`, pipelines, ShellCheck-clean code |
-| Python | [`nmap_parser.py`](python/nmap_parser/) | XML/greppable parsing, argparse, JSON output, pytest |
+| Python | [`nmap_parser.py`](python/nmap_parser/) | greppable output parsing, argparse, JSON/CSV output, pytest |
 | PowerShell | [`Get-ServiceBanner.ps1`](powershell/get-service-banner/) | TCP connections, parameter sets, structured output |
 | C | [`tcp_connect_check.c`](c/tcp_connect_check/) | BSD sockets, `connect()` with timeout, Makefile builds |
 
@@ -54,7 +54,7 @@ examples/       → Sample inputs/outputs for testing and demos
 ### Clone & Setup
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/scripting-portfolio.git
+git clone https://github.com/Duraacell/scripting-portfolio.git
 cd scripting-portfolio
 
 # Python environment

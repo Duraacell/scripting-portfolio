@@ -22,7 +22,7 @@ brew install python shellcheck gcc powershell
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # Clone and set up
-git clone https://github.com/<YOUR_USERNAME>/scripting-portfolio.git
+git clone https://github.com/Duraacell/scripting-portfolio.git
 cd scripting-portfolio/python
 uv sync
 ```
@@ -32,7 +32,7 @@ uv sync
 Most tools are pre-installed on Kali. Just clone and go:
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/scripting-portfolio.git
+git clone https://github.com/Duraacell/scripting-portfolio.git
 cd scripting-portfolio
 
 # Python setup

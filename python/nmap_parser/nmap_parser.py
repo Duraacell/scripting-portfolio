@@ -56,7 +56,7 @@ logging.basicConfig(
 log = logging.getLogger(__name__)
 
 PORT_ENTRY_RE = re.compile(
-    r"(\d+)/([a-z]+)/([a-z]+)/([^/]*)/([^/]*)/([^/,]*)/?"
+    r"(\d+)/([a-z]+)/([a-z]+)/([^/]*)/([^/]*)/([^/]*)/([^/,]*)"
 )
 
 
@@ -95,10 +95,10 @@ def parse_greppable_line(line: str) -> HostResult | None:
             ports.append(
                 PortInfo(
                     port=int(match.group(1)),
-                    state=match.group(3),
-                    protocol=match.group(2),
+                    state=match.group(2),
+                    protocol=match.group(3),
                     service=match.group(5).strip(),
-                    version=match.group(6).strip(),
+                    version=match.group(7).strip(),
                 )
             )
 
