@@ -1,19 +1,24 @@
 # Scripting Portfolio — OSCP Prep & Security Tooling
 
-> A curated collection of **Bash**, **Python**, **PowerShell**, and **C** scripts built while
-> preparing for the OffSec Certified Professional (OSCP) certification.
-> Every tool targets **authorized lab environments** (Hack The Box, TryHackMe,
-> local VMs) and emphasizes clean engineering practices.
+Hands-on scripts and utilities I'm building while working toward the OSCP.
+Everything here is written for **authorized lab environments** — Hack The Box,
+TryHackMe, and local VMs. The focus is on understanding how tools work under
+the hood instead of just running someone else's scripts.
 
 ---
 
-## Why This Repo Exists
+## About
 
-| Goal | How |
-|------|-----|
-| **Learn by building** | One working tool per concept — parsing, sockets, automation |
-| **Show recruiters real work** | Each script has docs, usage examples, and tests where applicable |
-| **Stay ethical** | Scoped to lab/CTF use; no weaponized malware or real-world targeting |
+I'm Daler — currently studying offensive security and working through the
+OffSec PEN-200 material. This repo is where I build the tools I actually use
+during labs and CTFs. Each script solves a real problem I ran into, and I
+document what I learned along the way.
+
+| Principle | |
+|-----------|---|
+| **Build it, don't just use it** | Writing my own nmap parser teaches more than piping to `grep` |
+| **Document everything** | Future me (and anyone reading this) should be able to run it cold |
+| **Stay in scope** | Lab/CTF use only — no weaponized malware, no real-world targeting |
 
 ---
 

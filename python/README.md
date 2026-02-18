@@ -13,7 +13,7 @@ Automation, network scripting, and tool-output parsers written in Python 3.11+.
 
 | Script | Description | Tier |
 |--------|-------------|------|
-| [`nmap_parser.py`](nmap_parser/) | Parse Nmap greppable/XML output into JSON or CSV | 2 |
+| [`nmap_parser.py`](nmap_parser/) | Parse Nmap greppable (-oG) output into JSON or CSV | 2 |
 
 ## Setup
 

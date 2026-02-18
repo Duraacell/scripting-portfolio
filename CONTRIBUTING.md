@@ -1,6 +1,6 @@
-# Contributing a New Script
+# Adding a New Script
 
-Follow this checklist every time you add a tool to the portfolio.
+Personal checklist I follow every time I add a tool.
 
 ## 1. Create the subfolder
 
@@ -12,23 +12,22 @@ Follow this checklist every time you add a tool to the portfolio.
 
 ## 2. Use the header template
 
-Copy the template from `<language>/templates/header.<ext>` into the top of
-your script. Fill in every field — this is what makes the repo look professional.
+Copy from `<language>/templates/header.<ext>`. Fill in every field.
 
-## 3. Write a README for the tool
+## 3. Write a README
 
-Each tool README should include:
+Each tool README covers:
 
 - **What it does** (one sentence)
-- **When to use it** (OSCP lab scenario)
+- **When to use it** (which part of the OSCP workflow)
 - **Usage** (copy-pasteable commands)
-- **Example output** (or reference `examples/`)
+- **Example output**
 - **Limitations**
+- **Technical notes** (implementation details worth knowing)
 
 ## 4. Add tests (Python)
 
-- Put tests in `python/tests/test_<tool_name>.py`
-- Run `uv run pytest` and make sure everything passes.
+Put tests in `python/tests/test_<tool_name>.py` and run `uv run pytest`.
 
 ## 5. Lint before committing
 
@@ -45,14 +44,10 @@ make -C c clean all   # must compile with zero warnings
 
 ## 6. Update the parent README
 
-Add your tool to the table in `<language>/README.md` and the root `README.md`
-if it is a significant addition.
+Add the tool to the table in `<language>/README.md`.
 
-## 7. Ethical check
+## 7. Sanity check
 
-Before committing, ask yourself:
-- Does this tool only work in a lab/CTF context?
-- Is the disclaimer present in the header?
-- Would you be comfortable showing this to an employer?
-
-If yes to all three, ship it.
+- Does this tool only make sense in a lab/CTF context?
+- Is the ethical disclaimer in the header?
+- Would I be comfortable walking someone through this code in an interview?

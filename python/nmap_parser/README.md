@@ -70,14 +70,12 @@ $ python nmap_parser.py -f ../../examples/sample-nmap-greppable.txt -p 80
 | `--service` | Filter by service substring (repeatable) |
 | `-v` | Verbose logging |
 
-## What It Teaches
+## Technical Notes
 
-- Parsing structured text with regex
-- Dataclasses for clean data modeling
-- `argparse` with repeatable flags and choices
-- JSON and CSV serialization
-- Separation of parsing, filtering, and output formatting
-- Writing testable functions (no global state)
+- Regex parses the 7-field Nmap greppable port format: `port/state/proto/owner/service/rpc/version`
+- `@dataclass` models (`PortInfo`, `HostResult`) keep data structured and serializable
+- Parsing, filtering, and formatting are separate functions — makes it easy to test and extend
+- `argparse` with `action="append"` allows stacking multiple `--port` and `--service` filters
 
 ## Limitations
 

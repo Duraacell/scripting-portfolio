@@ -59,13 +59,12 @@ dc01.corp.local
 | `-h` | Help |
 | `-V` | Version |
 
-## What It Teaches
+## Technical Notes
 
-- `getopts` argument parsing in Bash
-- Extended regex with `grep -oE`
-- Pipeline composition (`sort`, `tee`, `wc`)
-- `set -euo pipefail` for safe error handling
-- Separating user output (stdout) from diagnostic messages (stderr)
+- Uses `getopts` for argument parsing and `grep -oE` with extended regex
+- Pipeline composition: `sort`, `tee`, `wc` for dedup and output routing
+- Diagnostic messages go to stderr (`>&2`) so stdout stays pipe-friendly
+- `set -euo pipefail` catches errors early instead of silently continuing
 
 ## Limitations
 

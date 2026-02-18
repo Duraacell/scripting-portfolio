@@ -30,7 +30,7 @@
  *   make tcp_connect_check
  *   OR: gcc -Wall -Wextra -Werror -pedantic -std=c99 -o tcp_connect_check tcp_connect_check.c
  *
- * Author:       Portfolio Owner
+ * Author:       Daler Truitt
  * Date:         2026-02-18
  * License:      MIT
  * ============================================================================

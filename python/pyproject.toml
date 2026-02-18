@@ -7,14 +7,6 @@ license = { text = "MIT" }
 
 dependencies = []
 
-[project.optional-dependencies]
-dev = [
-    "black",
-    "ruff",
-    "mypy",
-    "pytest",
-]
-
 [dependency-groups]
 dev = [
     "black",

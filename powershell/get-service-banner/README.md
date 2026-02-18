@@ -49,14 +49,12 @@ Host      Port Status Banner
 | `-SendData` | Data to send after connecting | — |
 | `-Verbose` | Show diagnostic messages | Off |
 
-## What It Teaches
+## Technical Notes
 
-- `[CmdletBinding()]` and parameter validation attributes
-- TCP client connections with `System.Net.Sockets.TcpClient`
-- Async connection with timeout handling
-- Structured output with `[PSCustomObject]`
-- Proper resource cleanup with `try/finally`
-- Comment-based help for `Get-Help` integration
+- `ConnectAsync().Wait(TimeSpan)` implements a proper connection timeout without blocking indefinitely
+- Returns `[PSCustomObject]` so output is pipeline-friendly (`| Export-Csv`, `| Where-Object`, etc.)
+- `try/finally` ensures the TCP client and stream are always disposed, even on errors
+- Comment-based help means `Get-Help .\Get-ServiceBanner.ps1 -Full` works out of the box
 
 ## Limitations
 

@@ -34,14 +34,12 @@ $ ./bin/tcp_connect_check -h 10.10.10.1 -p 9999 -t 2
 [!] 10.10.10.1:9999 - TIMEOUT (no response within 2s)
 ```
 
-## What It Teaches
+## Technical Notes
 
-- BSD socket API: `socket()`, `connect()`, `select()`
-- Non-blocking I/O with `fcntl()` and `O_NONBLOCK`
-- `getopt_long` for CLI argument parsing in C
-- `struct timeval` for elapsed-time measurement
-- Error handling with `errno` and `strerror()`
-- Makefile compilation with strict warning flags
+- Uses non-blocking `connect()` + `select()` to implement the timeout — avoids hanging on filtered ports
+- `fcntl(fd, F_SETFL, O_NONBLOCK)` puts the socket in non-blocking mode; `select()` waits for writability
+- `getsockopt(SO_ERROR)` after `select()` returns the actual connection result
+- Compiles clean under `-Wall -Wextra -Werror -pedantic` on both Clang (macOS) and GCC (Linux)
 
 ## Limitations
 

@@ -29,7 +29,7 @@
 #   For authorized lab/CTF use only. Do not run against systems you do not
 #   own or have explicit written permission to test.
 #
-# Author:       Portfolio Owner
+# Author:       Daler Truitt
 # Date:         2026-02-18
 # License:      MIT
 # ============================================================================
